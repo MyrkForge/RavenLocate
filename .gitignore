@@ -1,0 +1,27 @@
+# Build outputs & .NET artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.nupkg
+*.snk
+
+# Packaging / release staging artifacts
+dist/
+*.zip
+
+# Private local remote config (never committed)
+.gitea-remote
+.env.local
+
+# Local logs, temp files, and editor clutter
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.zed/
+*.swp
+Libs/
