@@ -63,13 +63,13 @@ namespace RavenLocate.Config
             DebugLogging = config.Bind(
                 "General",
                 "DebugLogging",
-                true,
+                false,
                 "Emit verbose diagnostic events to the BepInEx log.");
 
             WriteDebugLogFile = config.Bind(
                 "General",
                 "WriteDebugLogFile",
-                true,
+                false,
                 "Mirror RavenLocate log lines to BepInEx/config/RavenLocate/ravenlocate-debug.log.");
 
             // [Locate]

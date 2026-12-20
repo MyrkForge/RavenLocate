@@ -1,6 +1,6 @@
 {
   "name": "RavenLocate",
-  "version_number": "0.1.0",
+  "version_number": "0.5.0",
   "website_url": "https://github.com/MyrkForge/RavenLocate",
   "description": "Single-purpose client-side Valheim mod for temporary map pins on nearby discovered POIs and resources.",
   "dependencies": [

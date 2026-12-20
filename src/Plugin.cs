@@ -12,7 +12,7 @@ namespace RavenLocate
     {
         public const string PluginGuid = "myrkforge.ravenlocate";
         public const string PluginName = "RavenLocate";
-        public const string PluginVersion = "0.1.0";
+        public const string PluginVersion = "0.5.0";
 
         private Harmony? _harmony;
         private DiagnosticLogger? _logger;
